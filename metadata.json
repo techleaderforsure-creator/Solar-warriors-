@@ -1,0 +1,6 @@
+{
+  "name": "SolarWise AI",
+  "description": "Interactive rooftop solar suitability, cost-savings, and power-cut backup advisor for households.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
